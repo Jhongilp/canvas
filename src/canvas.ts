@@ -1,11 +1,6 @@
-// import { setupGame1 } from "./game1/game1"
-// import { setupDrawApp } from "./ml_draw"
-// import { setupCartesianPlane } from "./trigo";
-import { setup2dPhysicsEngine } from "./2dPhysicsEngine/index";
+import { setupMultiPlayerSnakeTron } from "./multiPlayerSnakeTron";
 
 export function setupCanvas() {
   const canvas = document.querySelector<HTMLCanvasElement>("#canvas")!;
-
-  // setupDrawApp(canvas);
-  setup2dPhysicsEngine(canvas);
+  setupMultiPlayerSnakeTron(canvas);
 }
