@@ -1,6 +1,6 @@
 import { setupMultiPlayerSnakeTron } from ".";
 
-export function setupCanvas() {
+export function setupCanvas(websocket: WebSocket | null) {
   const canvas = document.querySelector<HTMLCanvasElement>("#canvas")!;
-  setupMultiPlayerSnakeTron(canvas);
+  setupMultiPlayerSnakeTron(canvas, websocket);
 }

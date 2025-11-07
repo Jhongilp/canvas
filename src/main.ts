@@ -6,5 +6,5 @@ document.querySelector<HTMLDivElement>('#app')!.innerHTML = `
   <canvas id="canvas"></canvas>
 `
 
-connectWebsocket()
-setupCanvas()
+const ws = connectWebsocket()
+setupCanvas(ws)
